@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-01T15:34:57.443Z",
+  "generatedAt": "2026-12-02T21:11:00.223Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -37014,33 +37014,33 @@
     "2023": {
       "scope": "year",
       "films": null,
-      "entries": 450,
-      "distinctFilms": 448,
+      "entries": 449,
+      "distinctFilms": 447,
       "firstEntry": "2023-01-01",
       "lastEntry": "2023-12-31",
       "spanDays": 365,
       "daysActive": 259,
-      "multiFilmDays": 128,
+      "multiFilmDays": 127,
       "rewatches": 15,
       "liked": 21,
-      "rated": 450,
+      "rated": 449,
       "releaseBreakdown": {
         "sameYear": 36,
-        "older": 414,
+        "older": 413,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 435,
+        "firstWatches": 434,
         "rewatches": 15
       },
       "reviewBreakdown": {
         "reviewed": 24,
-        "notReviewed": 426
+        "notReviewed": 425
       },
       "averageRating": 3.5,
       "perDay": 1.23,
       "perWeek": 8.6,
-      "perMonth": 37.5,
+      "perMonth": 37.4,
       "streak": {
         "length": 19,
         "startDate": "2023-09-09",
@@ -37059,7 +37059,7 @@
       "perYear": [
         {
           "year": 2023,
-          "films": 450,
+          "films": 449,
           "days": 259
         }
       ],
@@ -37070,14 +37070,14 @@
         55,
         52,
         63,
-        84
+        83
       ],
       "perMonthOfYear": [
         27,
         30,
         26,
         23,
-        42,
+        41,
         37,
         49,
         43,
@@ -37105,7 +37105,7 @@
         },
         {
           "month": "2023-05",
-          "count": 42
+          "count": 41
         },
         {
           "month": "2023-06",
@@ -37255,7 +37255,7 @@
           "week": 20,
           "start": "2023-05-08",
           "end": "2023-05-14",
-          "count": 11
+          "count": 10
         },
         {
           "week": 21,
@@ -37467,7 +37467,7 @@
         },
         {
           "rating": 1.5,
-          "count": 3
+          "count": 2
         },
         {
           "rating": 2,
@@ -37556,7 +37556,7 @@
         {
           "decade": 2010,
           "label": "2010s",
-          "count": 107,
+          "count": 106,
           "averageRating": 3.5
         },
         {
@@ -37622,46 +37622,46 @@
           "n": 200,
           "kind": "step",
           "date": "2023-07-08",
-          "title": "Return to Seoul",
-          "year": "2022",
-          "rating": 4,
-          "url": "https://letterboxd.com/darthrosenberg/film/return-to-seoul/",
+          "title": "24 Hour Party People",
+          "year": "2002",
+          "rating": 3.5,
+          "url": "https://letterboxd.com/darthrosenberg/film/24-hour-party-people/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:857071",
-          "lid": "zXDg",
-          "slug": "return-to-seoul"
+          "filmUid": "film:50119",
+          "lid": "26nI",
+          "slug": "24-hour-party-people"
         },
         {
           "n": 300,
           "kind": "step",
           "date": "2023-09-16",
-          "title": "A Summer Place",
-          "year": "2021",
-          "rating": 3,
-          "url": "https://letterboxd.com/darthrosenberg/film/a-summer-place-2021/",
+          "title": "The Secret in Their Eyes",
+          "year": "2009",
+          "rating": 4.5,
+          "url": "https://letterboxd.com/darthrosenberg/film/the-secret-in-their-eyes/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:722595",
-          "lid": "ujNA",
-          "slug": "a-summer-place-2021"
+          "filmUid": "film:36112",
+          "lid": "1vWw",
+          "slug": "the-secret-in-their-eyes"
         },
         {
           "n": 400,
           "kind": "step",
-          "date": "2023-11-07",
-          "title": "Jeanne Dielman, 23, quai du Commerce, 1080 Bruxelles",
-          "year": "1975",
-          "rating": 4.5,
-          "url": "https://letterboxd.com/darthrosenberg/film/jeanne-dielman-23-quai-du-commerce-1080-bruxelles/",
+          "date": "2023-11-09",
+          "title": "Scrapper",
+          "year": "2023",
+          "rating": 3.5,
+          "url": "https://letterboxd.com/darthrosenberg/film/scrapper-2023/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:21149",
-          "lid": "T18",
-          "slug": "jeanne-dielman-23-quai-du-commerce-1080-bruxelles"
+          "filmUid": "film:840863",
+          "lid": "zht4",
+          "slug": "scrapper-2023"
         },
         {
-          "n": 450,
+          "n": 449,
           "kind": "latest",
           "date": "2023-12-31",
           "title": "GoodFellas",
@@ -39681,29 +39681,29 @@
   },
   "allTime": {
     "scope": "all",
-    "films": 3436,
-    "entries": 3014,
-    "distinctFilms": 2915,
+    "films": 3435,
+    "entries": 3013,
+    "distinctFilms": 2914,
     "firstEntry": "2011-06-07",
     "lastEntry": "2026-11-25",
     "spanDays": 5651,
     "daysActive": 1677,
-    "multiFilmDays": 726,
+    "multiFilmDays": 725,
     "rewatches": 111,
     "liked": 135,
-    "rated": 2833,
+    "rated": 2832,
     "releaseBreakdown": {
       "sameYear": 300,
-      "older": 2713,
+      "older": 2712,
       "other": 1
     },
     "watchBreakdown": {
-      "firstWatches": 2903,
+      "firstWatches": 2902,
       "rewatches": 111
     },
     "reviewBreakdown": {
       "reviewed": 233,
-      "notReviewed": 2781
+      "notReviewed": 2780
     },
     "averageRating": 3.5,
     "perDay": 0.53,
@@ -39782,7 +39782,7 @@
       },
       {
         "year": 2023,
-        "films": 450,
+        "films": 449,
         "days": 259
       },
       {
@@ -39808,14 +39808,14 @@
       378,
       347,
       491,
-      491
+      490
     ],
     "perMonthOfYear": [
       207,
       218,
       249,
       201,
-      227,
+      226,
       214,
       220,
       208,
@@ -40399,7 +40399,7 @@
       },
       {
         "month": "2023-05",
-        "count": 42
+        "count": 41
       },
       {
         "month": "2023-06",
@@ -40582,7 +40582,7 @@
       },
       {
         "rating": 1.5,
-        "count": 16
+        "count": 15
       },
       {
         "rating": 2,
@@ -40689,7 +40689,7 @@
       {
         "decade": 2010,
         "label": "2010s",
-        "count": 952,
+        "count": 951,
         "averageRating": 3.5
       },
       {
@@ -41655,32 +41655,32 @@
         "n": 2000,
         "kind": "step",
         "date": "2024-06-02",
-        "title": "Seance on a Wet Afternoon",
-        "year": "1964",
+        "title": "The Edge of Heaven",
+        "year": "2007",
         "rating": 4,
-        "url": "https://letterboxd.com/darthrosenberg/film/seance-on-a-wet-afternoon/",
+        "url": "https://letterboxd.com/darthrosenberg/film/the-edge-of-heaven/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:49880",
-        "lid": "25La",
-        "slug": "seance-on-a-wet-afternoon"
+        "filmUid": "film:50599",
+        "lid": "27D8",
+        "slug": "the-edge-of-heaven"
       },
       {
         "n": 3000,
         "kind": "step",
         "date": "2026-10-31",
-        "title": "Hoax",
+        "title": "Five Star",
         "year": "2025",
-        "rating": 2,
-        "url": "https://letterboxd.com/darthrosenberg/film/hoax-2025/",
+        "rating": 3,
+        "url": "https://letterboxd.com/darthrosenberg/film/five-star-2025/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:1664459",
-        "lid": "17Q18",
-        "slug": "hoax-2025"
+        "filmUid": "film:1347085",
+        "lid": "UwnM",
+        "slug": "five-star-2025"
       },
       {
-        "n": 3014,
+        "n": 3013,
         "kind": "latest",
         "date": "2026-11-25",
         "title": "November",
