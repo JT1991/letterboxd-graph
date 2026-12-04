@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-02T21:11:00.223Z",
+  "generatedAt": "2026-12-04T00:47:28.377Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 9
   },
   "stats": {
-    "films": 699,
-    "daysActive": 491,
+    "films": 700,
+    "daysActive": 492,
     "streak": 17,
     "streakFilms": 29,
     "rewatches": 43,
@@ -17450,10 +17450,24 @@
       "date": "2026-12-03",
       "week": 100,
       "weekday": 4,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "The Innocents",
+          "year": "2016",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/the-innocents-2016/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:300296",
+          "lid": "cBcQ",
+          "slug": "the-innocents-2016"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/03/"
     },
@@ -30781,9 +30795,44 @@
         }
       ],
       "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/11/25/"
+    },
+    {
+      "date": "2026-12-03",
+      "count": 1,
+      "ratingAvg": 4,
+      "films": [
+        {
+          "title": "The Innocents",
+          "year": "2016",
+          "rating": 4,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/the-innocents-2016/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:300296",
+          "lid": "cBcQ",
+          "slug": "the-innocents-2016"
+        }
+      ],
+      "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/03/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-03",
+      "title": "The Innocents",
+      "year": "2016",
+      "rating": 4,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/darthrosenberg/film/the-innocents-2016/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:300296",
+      "lid": "cBcQ",
+      "slug": "the-innocents-2016"
+    },
     {
       "date": "2026-11-25",
       "title": "November",
@@ -30993,20 +31042,6 @@
       "filmUid": "film:44900",
       "lid": "1SNW",
       "slug": "suspiria"
-    },
-    {
-      "date": "2026-10-31",
-      "title": "Trick 'r Treat",
-      "year": "2007",
-      "rating": 3.5,
-      "rewatch": true,
-      "liked": false,
-      "url": "https://letterboxd.com/darthrosenberg/film/trick-r-treat/2/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:37483",
-      "lid": "1zvE",
-      "slug": "trick-r-treat"
     }
   ],
   "byYear": {
@@ -38998,33 +39033,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 266,
-      "distinctFilms": 264,
+      "entries": 267,
+      "distinctFilms": 265,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-11-25",
-      "spanDays": 329,
-      "daysActive": 206,
+      "lastEntry": "2026-12-03",
+      "spanDays": 337,
+      "daysActive": 207,
       "multiFilmDays": 42,
       "rewatches": 21,
       "liked": 10,
-      "rated": 261,
+      "rated": 262,
       "releaseBreakdown": {
         "sameYear": 36,
-        "older": 230,
+        "older": 231,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 245,
+        "firstWatches": 246,
         "rewatches": 21
       },
       "reviewBreakdown": {
         "reviewed": 30,
-        "notReviewed": 236
+        "notReviewed": 237
       },
       "averageRating": 3.4,
-      "perDay": 0.81,
-      "perWeek": 5.7,
-      "perMonth": 24.6,
+      "perDay": 0.79,
+      "perWeek": 5.5,
+      "perMonth": 24.1,
       "streak": {
         "length": 11,
         "startDate": "2026-10-16",
@@ -39043,8 +39078,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 266,
-          "days": 206
+          "films": 267,
+          "days": 207
         }
       ],
       "perWeekday": [
@@ -39052,7 +39087,7 @@
         30,
         31,
         37,
-        37,
+        38,
         41,
         54
       ],
@@ -39068,7 +39103,7 @@
         20,
         40,
         12,
-        0
+        1
       ],
       "monthSeries": [
         {
@@ -39114,6 +39149,10 @@
         {
           "month": "2026-11",
           "count": 12
+        },
+        {
+          "month": "2026-12",
+          "count": 1
         }
       ],
       "weekSeries": [
@@ -39409,7 +39448,7 @@
           "week": 49,
           "start": "2026-11-30",
           "end": "2026-12-06",
-          "count": 0
+          "count": 1
         },
         {
           "week": 50,
@@ -39463,7 +39502,7 @@
         },
         {
           "rating": 4,
-          "count": 63
+          "count": 64
         },
         {
           "rating": 4.5,
@@ -39544,7 +39583,7 @@
         {
           "decade": 2010,
           "label": "2010s",
-          "count": 50,
+          "count": 51,
           "averageRating": 3.5
         },
         {
@@ -39663,47 +39702,47 @@
           "slug": "inside-no-9-dead-line"
         },
         {
-          "n": 266,
+          "n": 267,
           "kind": "latest",
-          "date": "2026-11-25",
-          "title": "November",
-          "year": "2017",
+          "date": "2026-12-03",
+          "title": "The Innocents",
+          "year": "2016",
           "rating": 4,
-          "url": "https://letterboxd.com/darthrosenberg/film/november-2017/",
+          "url": "https://letterboxd.com/darthrosenberg/film/the-innocents-2016/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:370364",
-          "lid": "fxu8",
-          "slug": "november-2017"
+          "filmUid": "film:300296",
+          "lid": "cBcQ",
+          "slug": "the-innocents-2016"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 3435,
-    "entries": 3013,
-    "distinctFilms": 2914,
+    "films": 3436,
+    "entries": 3014,
+    "distinctFilms": 2915,
     "firstEntry": "2011-06-07",
-    "lastEntry": "2026-11-25",
-    "spanDays": 5651,
-    "daysActive": 1677,
+    "lastEntry": "2026-12-03",
+    "spanDays": 5659,
+    "daysActive": 1678,
     "multiFilmDays": 725,
     "rewatches": 111,
     "liked": 135,
-    "rated": 2832,
+    "rated": 2833,
     "releaseBreakdown": {
       "sameYear": 300,
-      "older": 2712,
+      "older": 2713,
       "other": 1
     },
     "watchBreakdown": {
-      "firstWatches": 2902,
+      "firstWatches": 2903,
       "rewatches": 111
     },
     "reviewBreakdown": {
       "reviewed": 233,
-      "notReviewed": 2780
+      "notReviewed": 2781
     },
     "averageRating": 3.5,
     "perDay": 0.53,
@@ -39797,8 +39836,8 @@
       },
       {
         "year": 2026,
-        "films": 266,
-        "days": 206
+        "films": 267,
+        "days": 207
       }
     ],
     "perWeekday": [
@@ -39806,7 +39845,7 @@
       363,
       367,
       378,
-      347,
+      348,
       491,
       490
     ],
@@ -39822,7 +39861,7 @@
       341,
       487,
       252,
-      190
+      191
     ],
     "monthSeries": [
       {
@@ -40568,6 +40607,10 @@
       {
         "month": "2026-11",
         "count": 12
+      },
+      {
+        "month": "2026-12",
+        "count": 1
       }
     ],
     "weekSeries": [],
@@ -40602,7 +40645,7 @@
       },
       {
         "rating": 4,
-        "count": 684
+        "count": 685
       },
       {
         "rating": 4.5,
@@ -40689,7 +40732,7 @@
       {
         "decade": 2010,
         "label": "2010s",
-        "count": 951,
+        "count": 952,
         "averageRating": 3.5
       },
       {
@@ -41680,18 +41723,18 @@
         "slug": "five-star-2025"
       },
       {
-        "n": 3013,
+        "n": 3014,
         "kind": "latest",
-        "date": "2026-11-25",
-        "title": "November",
-        "year": "2017",
+        "date": "2026-12-03",
+        "title": "The Innocents",
+        "year": "2016",
         "rating": 4,
-        "url": "https://letterboxd.com/darthrosenberg/film/november-2017/",
+        "url": "https://letterboxd.com/darthrosenberg/film/the-innocents-2016/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:370364",
-        "lid": "fxu8",
-        "slug": "november-2017"
+        "filmUid": "film:300296",
+        "lid": "cBcQ",
+        "slug": "the-innocents-2016"
       }
     ]
   }
