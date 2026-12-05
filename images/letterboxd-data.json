@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-04T00:47:28.377Z",
+  "generatedAt": "2026-12-05T07:12:36.726Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 9
   },
   "stats": {
-    "films": 700,
-    "daysActive": 492,
+    "films": 701,
+    "daysActive": 493,
     "streak": 17,
     "streakFilms": 29,
     "rewatches": 43,
@@ -17475,10 +17475,24 @@
       "date": "2026-12-04",
       "week": 100,
       "weekday": 5,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "The Children",
+          "year": "2008",
+          "rating": 3,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/the-children-2008/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:41636",
+          "lid": "1Kju",
+          "slug": "the-children-2008"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/04/"
     },
@@ -30816,9 +30830,44 @@
         }
       ],
       "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/03/"
+    },
+    {
+      "date": "2026-12-04",
+      "count": 1,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "The Children",
+          "year": "2008",
+          "rating": 3,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/the-children-2008/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:41636",
+          "lid": "1Kju",
+          "slug": "the-children-2008"
+        }
+      ],
+      "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/04/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-04",
+      "title": "The Children",
+      "year": "2008",
+      "rating": 3,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/darthrosenberg/film/the-children-2008/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:41636",
+      "lid": "1Kju",
+      "slug": "the-children-2008"
+    },
     {
       "date": "2026-12-03",
       "title": "The Innocents",
@@ -31028,20 +31077,6 @@
       "filmUid": "film:419979",
       "lid": "hCyy",
       "slug": "terrified-2017"
-    },
-    {
-      "date": "2026-10-31",
-      "title": "Suspiria",
-      "year": "1977",
-      "rating": 4,
-      "rewatch": true,
-      "liked": false,
-      "url": "https://letterboxd.com/darthrosenberg/film/suspiria/1/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:44900",
-      "lid": "1SNW",
-      "slug": "suspiria"
     }
   ],
   "byYear": {
@@ -39033,32 +39068,32 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 267,
-      "distinctFilms": 265,
+      "entries": 268,
+      "distinctFilms": 266,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-03",
-      "spanDays": 337,
-      "daysActive": 207,
+      "lastEntry": "2026-12-04",
+      "spanDays": 338,
+      "daysActive": 208,
       "multiFilmDays": 42,
       "rewatches": 21,
       "liked": 10,
-      "rated": 262,
+      "rated": 263,
       "releaseBreakdown": {
         "sameYear": 36,
-        "older": 231,
+        "older": 232,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 246,
+        "firstWatches": 247,
         "rewatches": 21
       },
       "reviewBreakdown": {
         "reviewed": 30,
-        "notReviewed": 237
+        "notReviewed": 238
       },
       "averageRating": 3.4,
       "perDay": 0.79,
-      "perWeek": 5.5,
+      "perWeek": 5.6,
       "perMonth": 24.1,
       "streak": {
         "length": 11,
@@ -39078,8 +39113,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 267,
-          "days": 207
+          "films": 268,
+          "days": 208
         }
       ],
       "perWeekday": [
@@ -39088,7 +39123,7 @@
         31,
         37,
         38,
-        41,
+        42,
         54
       ],
       "perMonthOfYear": [
@@ -39103,7 +39138,7 @@
         20,
         40,
         12,
-        1
+        2
       ],
       "monthSeries": [
         {
@@ -39152,7 +39187,7 @@
         },
         {
           "month": "2026-12",
-          "count": 1
+          "count": 2
         }
       ],
       "weekSeries": [
@@ -39448,7 +39483,7 @@
           "week": 49,
           "start": "2026-11-30",
           "end": "2026-12-06",
-          "count": 1
+          "count": 2
         },
         {
           "week": 50,
@@ -39494,7 +39529,7 @@
         },
         {
           "rating": 3,
-          "count": 63
+          "count": 64
         },
         {
           "rating": 3.5,
@@ -39577,8 +39612,8 @@
         {
           "decade": 2000,
           "label": "2000s",
-          "count": 18,
-          "averageRating": 4
+          "count": 19,
+          "averageRating": 3.5
         },
         {
           "decade": 2010,
@@ -39702,47 +39737,47 @@
           "slug": "inside-no-9-dead-line"
         },
         {
-          "n": 267,
+          "n": 268,
           "kind": "latest",
-          "date": "2026-12-03",
-          "title": "The Innocents",
-          "year": "2016",
-          "rating": 4,
-          "url": "https://letterboxd.com/darthrosenberg/film/the-innocents-2016/",
+          "date": "2026-12-04",
+          "title": "The Children",
+          "year": "2008",
+          "rating": 3,
+          "url": "https://letterboxd.com/darthrosenberg/film/the-children-2008/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:300296",
-          "lid": "cBcQ",
-          "slug": "the-innocents-2016"
+          "filmUid": "film:41636",
+          "lid": "1Kju",
+          "slug": "the-children-2008"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 3436,
-    "entries": 3014,
-    "distinctFilms": 2915,
+    "films": 3437,
+    "entries": 3015,
+    "distinctFilms": 2916,
     "firstEntry": "2011-06-07",
-    "lastEntry": "2026-12-03",
-    "spanDays": 5659,
-    "daysActive": 1678,
+    "lastEntry": "2026-12-04",
+    "spanDays": 5660,
+    "daysActive": 1679,
     "multiFilmDays": 725,
     "rewatches": 111,
     "liked": 135,
-    "rated": 2833,
+    "rated": 2834,
     "releaseBreakdown": {
       "sameYear": 300,
-      "older": 2713,
+      "older": 2714,
       "other": 1
     },
     "watchBreakdown": {
-      "firstWatches": 2903,
+      "firstWatches": 2904,
       "rewatches": 111
     },
     "reviewBreakdown": {
       "reviewed": 233,
-      "notReviewed": 2781
+      "notReviewed": 2782
     },
     "averageRating": 3.5,
     "perDay": 0.53,
@@ -39836,8 +39871,8 @@
       },
       {
         "year": 2026,
-        "films": 267,
-        "days": 207
+        "films": 268,
+        "days": 208
       }
     ],
     "perWeekday": [
@@ -39846,7 +39881,7 @@
       367,
       378,
       348,
-      491,
+      492,
       490
     ],
     "perMonthOfYear": [
@@ -39861,7 +39896,7 @@
       341,
       487,
       252,
-      191
+      192
     ],
     "monthSeries": [
       {
@@ -40610,7 +40645,7 @@
       },
       {
         "month": "2026-12",
-        "count": 1
+        "count": 2
       }
     ],
     "weekSeries": [],
@@ -40637,7 +40672,7 @@
       },
       {
         "rating": 3,
-        "count": 631
+        "count": 632
       },
       {
         "rating": 3.5,
@@ -40726,7 +40761,7 @@
       {
         "decade": 2000,
         "label": "2000s",
-        "count": 374,
+        "count": 375,
         "averageRating": 3.5
       },
       {
@@ -41723,18 +41758,18 @@
         "slug": "five-star-2025"
       },
       {
-        "n": 3014,
+        "n": 3015,
         "kind": "latest",
-        "date": "2026-12-03",
-        "title": "The Innocents",
-        "year": "2016",
-        "rating": 4,
-        "url": "https://letterboxd.com/darthrosenberg/film/the-innocents-2016/",
+        "date": "2026-12-04",
+        "title": "The Children",
+        "year": "2008",
+        "rating": 3,
+        "url": "https://letterboxd.com/darthrosenberg/film/the-children-2008/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:300296",
-        "lid": "cBcQ",
-        "slug": "the-innocents-2016"
+        "filmUid": "film:41636",
+        "lid": "1Kju",
+        "slug": "the-children-2008"
       }
     ]
   }
