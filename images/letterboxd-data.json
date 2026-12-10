@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-09T10:52:54.560Z",
+  "generatedAt": "2026-12-10T14:05:05.538Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 9
   },
   "stats": {
-    "films": 701,
-    "daysActive": 493,
+    "films": 702,
+    "daysActive": 494,
     "streak": 17,
     "streakFilms": 29,
     "rewatches": 43,
@@ -17544,10 +17544,24 @@
       "date": "2026-12-09",
       "week": 101,
       "weekday": 3,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "Redux Redux",
+          "year": "2025",
+          "rating": 3,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/redux-redux/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1234838",
+          "lid": "POnq",
+          "slug": "redux-redux"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/09/"
     },
@@ -30851,9 +30865,44 @@
         }
       ],
       "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/04/"
+    },
+    {
+      "date": "2026-12-09",
+      "count": 1,
+      "ratingAvg": 3,
+      "films": [
+        {
+          "title": "Redux Redux",
+          "year": "2025",
+          "rating": 3,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/redux-redux/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1234838",
+          "lid": "POnq",
+          "slug": "redux-redux"
+        }
+      ],
+      "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/09/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-09",
+      "title": "Redux Redux",
+      "year": "2025",
+      "rating": 3,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/darthrosenberg/film/redux-redux/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1234838",
+      "lid": "POnq",
+      "slug": "redux-redux"
+    },
     {
       "date": "2026-12-04",
       "title": "The Children",
@@ -31063,20 +31112,6 @@
       "filmUid": "film:331539",
       "lid": "dUu2",
       "slug": "the-autopsy-of-jane-doe"
-    },
-    {
-      "date": "2026-10-31",
-      "title": "Terrified",
-      "year": "2017",
-      "rating": 3,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/darthrosenberg/film/terrified-2017/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:419979",
-      "lid": "hCyy",
-      "slug": "terrified-2017"
     }
   ],
   "byYear": {
@@ -39068,33 +39103,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 268,
-      "distinctFilms": 266,
+      "entries": 269,
+      "distinctFilms": 267,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-04",
-      "spanDays": 338,
-      "daysActive": 208,
+      "lastEntry": "2026-12-09",
+      "spanDays": 343,
+      "daysActive": 209,
       "multiFilmDays": 42,
       "rewatches": 21,
       "liked": 10,
-      "rated": 263,
+      "rated": 264,
       "releaseBreakdown": {
         "sameYear": 36,
-        "older": 232,
+        "older": 233,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 247,
+        "firstWatches": 248,
         "rewatches": 21
       },
       "reviewBreakdown": {
         "reviewed": 30,
-        "notReviewed": 238
+        "notReviewed": 239
       },
       "averageRating": 3.4,
-      "perDay": 0.79,
-      "perWeek": 5.6,
-      "perMonth": 24.1,
+      "perDay": 0.78,
+      "perWeek": 5.5,
+      "perMonth": 23.9,
       "streak": {
         "length": 11,
         "startDate": "2026-10-16",
@@ -39113,15 +39148,15 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 268,
-          "days": 208
+          "films": 269,
+          "days": 209
         }
       ],
       "perWeekday": [
         36,
         30,
         31,
-        37,
+        38,
         38,
         42,
         54
@@ -39138,7 +39173,7 @@
         20,
         40,
         12,
-        2
+        3
       ],
       "monthSeries": [
         {
@@ -39187,7 +39222,7 @@
         },
         {
           "month": "2026-12",
-          "count": 2
+          "count": 3
         }
       ],
       "weekSeries": [
@@ -39489,7 +39524,7 @@
           "week": 50,
           "start": "2026-12-07",
           "end": "2026-12-13",
-          "count": 0
+          "count": 1
         },
         {
           "week": 51,
@@ -39529,7 +39564,7 @@
         },
         {
           "rating": 3,
-          "count": 64
+          "count": 65
         },
         {
           "rating": 3.5,
@@ -39624,7 +39659,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 129,
+          "count": 130,
           "averageRating": 3.5
         }
       ],
@@ -39737,47 +39772,47 @@
           "slug": "inside-no-9-dead-line"
         },
         {
-          "n": 268,
+          "n": 269,
           "kind": "latest",
-          "date": "2026-12-04",
-          "title": "The Children",
-          "year": "2008",
+          "date": "2026-12-09",
+          "title": "Redux Redux",
+          "year": "2025",
           "rating": 3,
-          "url": "https://letterboxd.com/darthrosenberg/film/the-children-2008/",
+          "url": "https://letterboxd.com/darthrosenberg/film/redux-redux/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:41636",
-          "lid": "1Kju",
-          "slug": "the-children-2008"
+          "filmUid": "film:1234838",
+          "lid": "POnq",
+          "slug": "redux-redux"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 3437,
-    "entries": 3015,
-    "distinctFilms": 2916,
+    "films": 3438,
+    "entries": 3016,
+    "distinctFilms": 2917,
     "firstEntry": "2011-06-07",
-    "lastEntry": "2026-12-04",
-    "spanDays": 5660,
-    "daysActive": 1679,
+    "lastEntry": "2026-12-09",
+    "spanDays": 5665,
+    "daysActive": 1680,
     "multiFilmDays": 725,
     "rewatches": 111,
     "liked": 135,
-    "rated": 2834,
+    "rated": 2835,
     "releaseBreakdown": {
       "sameYear": 300,
-      "older": 2714,
+      "older": 2715,
       "other": 1
     },
     "watchBreakdown": {
-      "firstWatches": 2904,
+      "firstWatches": 2905,
       "rewatches": 111
     },
     "reviewBreakdown": {
       "reviewed": 233,
-      "notReviewed": 2782
+      "notReviewed": 2783
     },
     "averageRating": 3.5,
     "perDay": 0.53,
@@ -39871,15 +39906,15 @@
       },
       {
         "year": 2026,
-        "films": 268,
-        "days": 208
+        "films": 269,
+        "days": 209
       }
     ],
     "perWeekday": [
       577,
       363,
       367,
-      378,
+      379,
       348,
       492,
       490
@@ -39896,7 +39931,7 @@
       341,
       487,
       252,
-      192
+      193
     ],
     "monthSeries": [
       {
@@ -40645,7 +40680,7 @@
       },
       {
         "month": "2026-12",
-        "count": 2
+        "count": 3
       }
     ],
     "weekSeries": [],
@@ -40672,7 +40707,7 @@
       },
       {
         "rating": 3,
-        "count": 632
+        "count": 633
       },
       {
         "rating": 3.5,
@@ -40773,7 +40808,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 817,
+        "count": 818,
         "averageRating": 3.5
       }
     ],
@@ -41758,18 +41793,18 @@
         "slug": "five-star-2025"
       },
       {
-        "n": 3015,
+        "n": 3016,
         "kind": "latest",
-        "date": "2026-12-04",
-        "title": "The Children",
-        "year": "2008",
+        "date": "2026-12-09",
+        "title": "Redux Redux",
+        "year": "2025",
         "rating": 3,
-        "url": "https://letterboxd.com/darthrosenberg/film/the-children-2008/",
+        "url": "https://letterboxd.com/darthrosenberg/film/redux-redux/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:41636",
-        "lid": "1Kju",
-        "slug": "the-children-2008"
+        "filmUid": "film:1234838",
+        "lid": "POnq",
+        "slug": "redux-redux"
       }
     ]
   }
