@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-14T13:36:52.157Z",
+  "generatedAt": "2026-12-15T19:16:39.440Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 9
   },
   "stats": {
-    "films": 702,
-    "daysActive": 494,
+    "films": 703,
+    "daysActive": 495,
     "streak": 17,
     "streakFilms": 29,
     "rewatches": 43,
@@ -17613,10 +17613,24 @@
       "date": "2026-12-14",
       "week": 102,
       "weekday": 1,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "Proxies",
+          "year": "2026",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/proxies-2026/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1491285",
+          "lid": "10zvQ",
+          "slug": "proxies-2026"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/14/"
     },
@@ -30886,9 +30900,44 @@
         }
       ],
       "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/09/"
+    },
+    {
+      "date": "2026-12-14",
+      "count": 1,
+      "ratingAvg": 3.5,
+      "films": [
+        {
+          "title": "Proxies",
+          "year": "2026",
+          "rating": 3.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/proxies-2026/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1491285",
+          "lid": "10zvQ",
+          "slug": "proxies-2026"
+        }
+      ],
+      "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/14/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-14",
+      "title": "Proxies",
+      "year": "2026",
+      "rating": 3.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/darthrosenberg/film/proxies-2026/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1491285",
+      "lid": "10zvQ",
+      "slug": "proxies-2026"
+    },
     {
       "date": "2026-12-09",
       "title": "Redux Redux",
@@ -31098,20 +31147,6 @@
       "filmUid": "film:10323",
       "lid": "qR0",
       "slug": "lancelot-of-the-lake"
-    },
-    {
-      "date": "2026-10-31",
-      "title": "The Autopsy of Jane Doe",
-      "year": "2016",
-      "rating": 3.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/darthrosenberg/film/the-autopsy-of-jane-doe/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:331539",
-      "lid": "dUu2",
-      "slug": "the-autopsy-of-jane-doe"
     }
   ],
   "byYear": {
@@ -39103,33 +39138,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 269,
-      "distinctFilms": 267,
+      "entries": 270,
+      "distinctFilms": 268,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-09",
-      "spanDays": 343,
-      "daysActive": 209,
+      "lastEntry": "2026-12-14",
+      "spanDays": 348,
+      "daysActive": 210,
       "multiFilmDays": 42,
       "rewatches": 21,
       "liked": 10,
-      "rated": 264,
+      "rated": 265,
       "releaseBreakdown": {
-        "sameYear": 36,
+        "sameYear": 37,
         "older": 233,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 248,
+        "firstWatches": 249,
         "rewatches": 21
       },
       "reviewBreakdown": {
         "reviewed": 30,
-        "notReviewed": 239
+        "notReviewed": 240
       },
       "averageRating": 3.4,
       "perDay": 0.78,
-      "perWeek": 5.5,
-      "perMonth": 23.9,
+      "perWeek": 5.4,
+      "perMonth": 23.6,
       "streak": {
         "length": 11,
         "startDate": "2026-10-16",
@@ -39148,13 +39183,13 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 269,
-          "days": 209
+          "films": 270,
+          "days": 210
         }
       ],
       "perWeekday": [
         36,
-        30,
+        31,
         31,
         38,
         38,
@@ -39173,7 +39208,7 @@
         20,
         40,
         12,
-        3
+        4
       ],
       "monthSeries": [
         {
@@ -39222,7 +39257,7 @@
         },
         {
           "month": "2026-12",
-          "count": 3
+          "count": 4
         }
       ],
       "weekSeries": [
@@ -39530,7 +39565,7 @@
           "week": 51,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "count": 0
+          "count": 1
         },
         {
           "week": 52,
@@ -39568,7 +39603,7 @@
         },
         {
           "rating": 3.5,
-          "count": 78
+          "count": 79
         },
         {
           "rating": 4,
@@ -39659,7 +39694,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 130,
+          "count": 131,
           "averageRating": 3.5
         }
       ],
@@ -39772,47 +39807,47 @@
           "slug": "inside-no-9-dead-line"
         },
         {
-          "n": 269,
+          "n": 270,
           "kind": "latest",
-          "date": "2026-12-09",
-          "title": "Redux Redux",
-          "year": "2025",
-          "rating": 3,
-          "url": "https://letterboxd.com/darthrosenberg/film/redux-redux/",
+          "date": "2026-12-14",
+          "title": "Proxies",
+          "year": "2026",
+          "rating": 3.5,
+          "url": "https://letterboxd.com/darthrosenberg/film/proxies-2026/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:1234838",
-          "lid": "POnq",
-          "slug": "redux-redux"
+          "filmUid": "film:1491285",
+          "lid": "10zvQ",
+          "slug": "proxies-2026"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 3438,
-    "entries": 3016,
-    "distinctFilms": 2917,
+    "films": 3439,
+    "entries": 3017,
+    "distinctFilms": 2918,
     "firstEntry": "2011-06-07",
-    "lastEntry": "2026-12-09",
-    "spanDays": 5665,
-    "daysActive": 1680,
+    "lastEntry": "2026-12-14",
+    "spanDays": 5670,
+    "daysActive": 1681,
     "multiFilmDays": 725,
     "rewatches": 111,
     "liked": 135,
-    "rated": 2835,
+    "rated": 2836,
     "releaseBreakdown": {
-      "sameYear": 300,
+      "sameYear": 301,
       "older": 2715,
       "other": 1
     },
     "watchBreakdown": {
-      "firstWatches": 2905,
+      "firstWatches": 2906,
       "rewatches": 111
     },
     "reviewBreakdown": {
       "reviewed": 233,
-      "notReviewed": 2783
+      "notReviewed": 2784
     },
     "averageRating": 3.5,
     "perDay": 0.53,
@@ -39906,13 +39941,13 @@
       },
       {
         "year": 2026,
-        "films": 269,
-        "days": 209
+        "films": 270,
+        "days": 210
       }
     ],
     "perWeekday": [
       577,
-      363,
+      364,
       367,
       379,
       348,
@@ -39931,7 +39966,7 @@
       341,
       487,
       252,
-      193
+      194
     ],
     "monthSeries": [
       {
@@ -40680,7 +40715,7 @@
       },
       {
         "month": "2026-12",
-        "count": 3
+        "count": 4
       }
     ],
     "weekSeries": [],
@@ -40711,7 +40746,7 @@
       },
       {
         "rating": 3.5,
-        "count": 811
+        "count": 812
       },
       {
         "rating": 4,
@@ -40808,7 +40843,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 818,
+        "count": 819,
         "averageRating": 3.5
       }
     ],
@@ -41793,18 +41828,18 @@
         "slug": "five-star-2025"
       },
       {
-        "n": 3016,
+        "n": 3017,
         "kind": "latest",
-        "date": "2026-12-09",
-        "title": "Redux Redux",
-        "year": "2025",
-        "rating": 3,
-        "url": "https://letterboxd.com/darthrosenberg/film/redux-redux/",
+        "date": "2026-12-14",
+        "title": "Proxies",
+        "year": "2026",
+        "rating": 3.5,
+        "url": "https://letterboxd.com/darthrosenberg/film/proxies-2026/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:1234838",
-        "lid": "POnq",
-        "slug": "redux-redux"
+        "filmUid": "film:1491285",
+        "lid": "10zvQ",
+        "slug": "proxies-2026"
       }
     ]
   }
