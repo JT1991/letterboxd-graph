@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-21T05:01:46.886Z",
+  "generatedAt": "2026-12-22T06:21:02.192Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,8 +18,8 @@
     "maxCount": 9
   },
   "stats": {
-    "films": 704,
-    "daysActive": 496,
+    "films": 705,
+    "daysActive": 497,
     "streak": 17,
     "streakFilms": 29,
     "rewatches": 43,
@@ -17707,10 +17707,24 @@
       "date": "2026-12-20",
       "week": 103,
       "weekday": 0,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 2.5,
+      "films": [
+        {
+          "title": "The Damned",
+          "year": "2024",
+          "rating": 2.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/the-damned-2024-1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:764843",
+          "lid": "w5HM",
+          "slug": "the-damned-2024-1"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/20/"
     },
@@ -30956,9 +30970,44 @@
         }
       ],
       "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/18/"
+    },
+    {
+      "date": "2026-12-20",
+      "count": 1,
+      "ratingAvg": 2.5,
+      "films": [
+        {
+          "title": "The Damned",
+          "year": "2024",
+          "rating": 2.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/the-damned-2024-1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:764843",
+          "lid": "w5HM",
+          "slug": "the-damned-2024-1"
+        }
+      ],
+      "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/20/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-20",
+      "title": "The Damned",
+      "year": "2024",
+      "rating": 2.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/darthrosenberg/film/the-damned-2024-1/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:764843",
+      "lid": "w5HM",
+      "slug": "the-damned-2024-1"
+    },
     {
       "date": "2026-12-18",
       "title": "The Hedgehog",
@@ -31168,20 +31217,6 @@
       "filmUid": "film:802632",
       "lid": "xG0M",
       "slug": "wild-horse-nine"
-    },
-    {
-      "date": "2026-11-03",
-      "title": "Nitram",
-      "year": "2021",
-      "rating": 3.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/darthrosenberg/film/nitram/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:715155",
-      "lid": "u0rA",
-      "slug": "nitram"
     }
   ],
   "byYear": {
@@ -39173,28 +39208,28 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 271,
-      "distinctFilms": 269,
+      "entries": 272,
+      "distinctFilms": 270,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-18",
-      "spanDays": 352,
-      "daysActive": 211,
+      "lastEntry": "2026-12-20",
+      "spanDays": 354,
+      "daysActive": 212,
       "multiFilmDays": 42,
       "rewatches": 21,
       "liked": 10,
-      "rated": 266,
+      "rated": 267,
       "releaseBreakdown": {
         "sameYear": 37,
-        "older": 234,
+        "older": 235,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 250,
+        "firstWatches": 251,
         "rewatches": 21
       },
       "reviewBreakdown": {
         "reviewed": 30,
-        "notReviewed": 241
+        "notReviewed": 242
       },
       "averageRating": 3.4,
       "perDay": 0.77,
@@ -39218,12 +39253,12 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 271,
-          "days": 211
+          "films": 272,
+          "days": 212
         }
       ],
       "perWeekday": [
-        36,
+        37,
         31,
         31,
         38,
@@ -39243,7 +39278,7 @@
         20,
         40,
         12,
-        5
+        6
       ],
       "monthSeries": [
         {
@@ -39292,7 +39327,7 @@
         },
         {
           "month": "2026-12",
-          "count": 5
+          "count": 6
         }
       ],
       "weekSeries": [
@@ -39600,7 +39635,7 @@
           "week": 51,
           "start": "2026-12-14",
           "end": "2026-12-20",
-          "count": 2
+          "count": 3
         },
         {
           "week": 52,
@@ -39630,7 +39665,7 @@
         },
         {
           "rating": 2.5,
-          "count": 26
+          "count": 27
         },
         {
           "rating": 3,
@@ -39729,7 +39764,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 131,
+          "count": 132,
           "averageRating": 3.5
         }
       ],
@@ -39842,47 +39877,47 @@
           "slug": "inside-no-9-dead-line"
         },
         {
-          "n": 271,
+          "n": 272,
           "kind": "latest",
-          "date": "2026-12-18",
-          "title": "The Hedgehog",
-          "year": "2009",
-          "rating": 3.5,
-          "url": "https://letterboxd.com/darthrosenberg/film/the-hedgehog/",
+          "date": "2026-12-20",
+          "title": "The Damned",
+          "year": "2024",
+          "rating": 2.5,
+          "url": "https://letterboxd.com/darthrosenberg/film/the-damned-2024-1/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:39539",
-          "lid": "1ERg",
-          "slug": "the-hedgehog"
+          "filmUid": "film:764843",
+          "lid": "w5HM",
+          "slug": "the-damned-2024-1"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 3440,
-    "entries": 3018,
-    "distinctFilms": 2919,
+    "films": 3441,
+    "entries": 3019,
+    "distinctFilms": 2920,
     "firstEntry": "2011-06-07",
-    "lastEntry": "2026-12-18",
-    "spanDays": 5674,
-    "daysActive": 1682,
+    "lastEntry": "2026-12-20",
+    "spanDays": 5676,
+    "daysActive": 1683,
     "multiFilmDays": 725,
     "rewatches": 111,
     "liked": 135,
-    "rated": 2837,
+    "rated": 2838,
     "releaseBreakdown": {
       "sameYear": 301,
-      "older": 2716,
+      "older": 2717,
       "other": 1
     },
     "watchBreakdown": {
-      "firstWatches": 2907,
+      "firstWatches": 2908,
       "rewatches": 111
     },
     "reviewBreakdown": {
       "reviewed": 233,
-      "notReviewed": 2785
+      "notReviewed": 2786
     },
     "averageRating": 3.5,
     "perDay": 0.53,
@@ -39976,12 +40011,12 @@
       },
       {
         "year": 2026,
-        "films": 271,
-        "days": 211
+        "films": 272,
+        "days": 212
       }
     ],
     "perWeekday": [
-      577,
+      578,
       364,
       367,
       379,
@@ -40001,7 +40036,7 @@
       341,
       487,
       252,
-      195
+      196
     ],
     "monthSeries": [
       {
@@ -40750,7 +40785,7 @@
       },
       {
         "month": "2026-12",
-        "count": 5
+        "count": 6
       }
     ],
     "weekSeries": [],
@@ -40773,7 +40808,7 @@
       },
       {
         "rating": 2.5,
-        "count": 281
+        "count": 282
       },
       {
         "rating": 3,
@@ -40878,7 +40913,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 819,
+        "count": 820,
         "averageRating": 3.5
       }
     ],
@@ -41863,18 +41898,18 @@
         "slug": "five-star-2025"
       },
       {
-        "n": 3018,
+        "n": 3019,
         "kind": "latest",
-        "date": "2026-12-18",
-        "title": "The Hedgehog",
-        "year": "2009",
-        "rating": 3.5,
-        "url": "https://letterboxd.com/darthrosenberg/film/the-hedgehog/",
+        "date": "2026-12-20",
+        "title": "The Damned",
+        "year": "2024",
+        "rating": 2.5,
+        "url": "https://letterboxd.com/darthrosenberg/film/the-damned-2024-1/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:39539",
-        "lid": "1ERg",
-        "slug": "the-hedgehog"
+        "filmUid": "film:764843",
+        "lid": "w5HM",
+        "slug": "the-damned-2024-1"
       }
     ]
   }
