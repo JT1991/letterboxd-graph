@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-22T06:21:02.192Z",
+  "generatedAt": "2026-12-23T05:41:07.537Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,11 +18,11 @@
     "maxCount": 9
   },
   "stats": {
-    "films": 705,
-    "daysActive": 497,
+    "films": 706,
+    "daysActive": 498,
     "streak": 17,
     "streakFilms": 29,
-    "rewatches": 43,
+    "rewatches": 44,
     "liked": 31
   },
   "monthLabels": [
@@ -17743,10 +17743,24 @@
       "date": "2026-12-22",
       "week": 103,
       "weekday": 2,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 1,
+      "ratingAvg": 4.5,
+      "films": [
+        {
+          "title": "Emilie Muller",
+          "year": "1993",
+          "rating": 4.5,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/emilie-muller/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:346213",
+          "lid": "ewEO",
+          "slug": "emilie-muller"
+        }
+      ],
+      "level": 1,
       "inRange": true,
       "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/22/"
     },
@@ -30991,9 +31005,44 @@
         }
       ],
       "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/20/"
+    },
+    {
+      "date": "2026-12-22",
+      "count": 1,
+      "ratingAvg": 4.5,
+      "films": [
+        {
+          "title": "Emilie Muller",
+          "year": "1993",
+          "rating": 4.5,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/emilie-muller/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:346213",
+          "lid": "ewEO",
+          "slug": "emilie-muller"
+        }
+      ],
+      "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/22/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-22",
+      "title": "Emilie Muller",
+      "year": "1993",
+      "rating": 4.5,
+      "rewatch": true,
+      "liked": false,
+      "url": "https://letterboxd.com/darthrosenberg/film/emilie-muller/1/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:346213",
+      "lid": "ewEO",
+      "slug": "emilie-muller"
+    },
     {
       "date": "2026-12-20",
       "title": "The Damned",
@@ -31203,20 +31252,6 @@
       "filmUid": "film:845706",
       "lid": "zu4c",
       "slug": "godzilla-minus-one"
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Wild Horse Nine",
-      "year": "2026",
-      "rating": 4,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/darthrosenberg/film/wild-horse-nine/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:802632",
-      "lid": "xG0M",
-      "slug": "wild-horse-nine"
     }
   ],
   "byYear": {
@@ -39208,33 +39243,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 272,
-      "distinctFilms": 270,
+      "entries": 273,
+      "distinctFilms": 271,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-20",
-      "spanDays": 354,
-      "daysActive": 212,
+      "lastEntry": "2026-12-22",
+      "spanDays": 356,
+      "daysActive": 213,
       "multiFilmDays": 42,
-      "rewatches": 21,
+      "rewatches": 22,
       "liked": 10,
-      "rated": 267,
+      "rated": 268,
       "releaseBreakdown": {
         "sameYear": 37,
-        "older": 235,
+        "older": 236,
         "other": 0
       },
       "watchBreakdown": {
         "firstWatches": 251,
-        "rewatches": 21
+        "rewatches": 22
       },
       "reviewBreakdown": {
         "reviewed": 30,
-        "notReviewed": 242
+        "notReviewed": 243
       },
       "averageRating": 3.4,
       "perDay": 0.77,
       "perWeek": 5.4,
-      "perMonth": 23.4,
+      "perMonth": 23.3,
       "streak": {
         "length": 11,
         "startDate": "2026-10-16",
@@ -39253,14 +39288,14 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 272,
-          "days": 212
+          "films": 273,
+          "days": 213
         }
       ],
       "perWeekday": [
         37,
         31,
-        31,
+        32,
         38,
         38,
         43,
@@ -39278,7 +39313,7 @@
         20,
         40,
         12,
-        6
+        7
       ],
       "monthSeries": [
         {
@@ -39327,7 +39362,7 @@
         },
         {
           "month": "2026-12",
-          "count": 6
+          "count": 7
         }
       ],
       "weekSeries": [
@@ -39641,7 +39676,7 @@
           "week": 52,
           "start": "2026-12-21",
           "end": "2026-12-27",
-          "count": 0
+          "count": 1
         },
         {
           "week": 53,
@@ -39681,7 +39716,7 @@
         },
         {
           "rating": 4.5,
-          "count": 21
+          "count": 22
         },
         {
           "rating": 5,
@@ -39746,8 +39781,8 @@
         {
           "decade": 1990,
           "label": "1990s",
-          "count": 11,
-          "averageRating": 3.5
+          "count": 12,
+          "averageRating": 4
         },
         {
           "decade": 2000,
@@ -39877,18 +39912,18 @@
           "slug": "inside-no-9-dead-line"
         },
         {
-          "n": 272,
+          "n": 273,
           "kind": "latest",
-          "date": "2026-12-20",
-          "title": "The Damned",
-          "year": "2024",
-          "rating": 2.5,
-          "url": "https://letterboxd.com/darthrosenberg/film/the-damned-2024-1/",
+          "date": "2026-12-22",
+          "title": "Emilie Muller",
+          "year": "1993",
+          "rating": 4.5,
+          "url": "https://letterboxd.com/darthrosenberg/film/emilie-muller/1/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:764843",
-          "lid": "w5HM",
-          "slug": "the-damned-2024-1"
+          "filmUid": "film:346213",
+          "lid": "ewEO",
+          "slug": "emilie-muller"
         }
       ]
     }
@@ -39896,28 +39931,28 @@
   "allTime": {
     "scope": "all",
     "films": 3441,
-    "entries": 3019,
+    "entries": 3020,
     "distinctFilms": 2920,
     "firstEntry": "2011-06-07",
-    "lastEntry": "2026-12-20",
-    "spanDays": 5676,
-    "daysActive": 1683,
+    "lastEntry": "2026-12-22",
+    "spanDays": 5678,
+    "daysActive": 1684,
     "multiFilmDays": 725,
-    "rewatches": 111,
+    "rewatches": 112,
     "liked": 135,
-    "rated": 2838,
+    "rated": 2839,
     "releaseBreakdown": {
       "sameYear": 301,
-      "older": 2717,
+      "older": 2718,
       "other": 1
     },
     "watchBreakdown": {
       "firstWatches": 2908,
-      "rewatches": 111
+      "rewatches": 112
     },
     "reviewBreakdown": {
       "reviewed": 233,
-      "notReviewed": 2786
+      "notReviewed": 2787
     },
     "averageRating": 3.5,
     "perDay": 0.53,
@@ -40011,14 +40046,14 @@
       },
       {
         "year": 2026,
-        "films": 272,
-        "days": 212
+        "films": 273,
+        "days": 213
       }
     ],
     "perWeekday": [
       578,
       364,
-      367,
+      368,
       379,
       348,
       493,
@@ -40036,7 +40071,7 @@
       341,
       487,
       252,
-      196
+      197
     ],
     "monthSeries": [
       {
@@ -40785,7 +40820,7 @@
       },
       {
         "month": "2026-12",
-        "count": 6
+        "count": 7
       }
     ],
     "weekSeries": [],
@@ -40824,7 +40859,7 @@
       },
       {
         "rating": 4.5,
-        "count": 288
+        "count": 289
       },
       {
         "rating": 5,
@@ -40895,7 +40930,7 @@
       {
         "decade": 1990,
         "label": "1990s",
-        "count": 202,
+        "count": 203,
         "averageRating": 3.5
       },
       {
@@ -41117,6 +41152,16 @@
         "slug": "dune-2021",
         "views": 2,
         "averageRating": 4
+      },
+      {
+        "title": "Emilie Muller",
+        "year": "1993",
+        "url": "https://letterboxd.com/darthrosenberg/film/emilie-muller/",
+        "filmUid": "film:346213",
+        "lid": "ewEO",
+        "slug": "emilie-muller",
+        "views": 2,
+        "averageRating": 4.5
       },
       {
         "title": "Fargo",
@@ -41898,18 +41943,18 @@
         "slug": "five-star-2025"
       },
       {
-        "n": 3019,
+        "n": 3020,
         "kind": "latest",
-        "date": "2026-12-20",
-        "title": "The Damned",
-        "year": "2024",
-        "rating": 2.5,
-        "url": "https://letterboxd.com/darthrosenberg/film/the-damned-2024-1/",
+        "date": "2026-12-22",
+        "title": "Emilie Muller",
+        "year": "1993",
+        "rating": 4.5,
+        "url": "https://letterboxd.com/darthrosenberg/film/emilie-muller/1/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:764843",
-        "lid": "w5HM",
-        "slug": "the-damned-2024-1"
+        "filmUid": "film:346213",
+        "lid": "ewEO",
+        "slug": "emilie-muller"
       }
     ]
   }
