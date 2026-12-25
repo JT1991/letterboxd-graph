@@ -6,7 +6,7 @@
     2026,
     2025
   ],
-  "generatedAt": "2026-12-24T05:45:14.010Z",
+  "generatedAt": "2026-12-25T05:33:43.809Z",
   "meta": {
     "weekStart": "sunday",
     "minYear": 2025,
@@ -18,11 +18,11 @@
     "maxCount": 9
   },
   "stats": {
-    "films": 706,
-    "daysActive": 498,
+    "films": 709,
+    "daysActive": 499,
     "streak": 17,
     "streakFilms": 29,
-    "rewatches": 44,
+    "rewatches": 46,
     "liked": 31
   },
   "monthLabels": [
@@ -14312,12 +14312,12 @@
       "week": 80,
       "weekday": 1,
       "count": 1,
-      "ratingAvg": 3.5,
+      "ratingAvg": 4,
       "films": [
         {
           "title": "The Eternaut",
           "year": "2025",
-          "rating": 3.5,
+          "rating": 4,
           "rewatch": false,
           "liked": false,
           "url": "https://letterboxd.com/darthrosenberg/film/the-eternaut/",
@@ -17779,10 +17779,50 @@
       "date": "2026-12-24",
       "week": 103,
       "weekday": 4,
-      "count": 0,
-      "ratingAvg": null,
-      "films": [],
-      "level": 0,
+      "count": 3,
+      "ratingAvg": 3.3,
+      "films": [
+        {
+          "title": "Black Christmas",
+          "year": "1974",
+          "rating": 3.5,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/black-christmas/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:41305",
+          "lid": "1Js6",
+          "slug": "black-christmas"
+        },
+        {
+          "title": "The Signalman",
+          "year": "1976",
+          "rating": 4,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/the-signalman/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:86429",
+          "lid": "3CQa",
+          "slug": "the-signalman"
+        },
+        {
+          "title": "A Ghost Story for Christmas: The Bride's Chamber",
+          "year": "2026",
+          "rating": 2.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/a-ghost-story-for-christmas-the-brides-chamber/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1647588",
+          "lid": "17880",
+          "slug": "a-ghost-story-for-christmas-the-brides-chamber"
+        }
+      ],
+      "level": 2,
       "inRange": true,
       "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/24/"
     },
@@ -28729,12 +28769,12 @@
     {
       "date": "2026-07-13",
       "count": 1,
-      "ratingAvg": 3.5,
+      "ratingAvg": 4,
       "films": [
         {
           "title": "The Eternaut",
           "year": "2025",
-          "rating": 3.5,
+          "rating": 4,
           "rewatch": false,
           "liked": false,
           "url": "https://letterboxd.com/darthrosenberg/film/the-eternaut/",
@@ -31026,9 +31066,98 @@
         }
       ],
       "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/22/"
+    },
+    {
+      "date": "2026-12-24",
+      "count": 3,
+      "ratingAvg": 3.3,
+      "films": [
+        {
+          "title": "Black Christmas",
+          "year": "1974",
+          "rating": 3.5,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/black-christmas/1/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:41305",
+          "lid": "1Js6",
+          "slug": "black-christmas"
+        },
+        {
+          "title": "The Signalman",
+          "year": "1976",
+          "rating": 4,
+          "rewatch": true,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/the-signalman/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:86429",
+          "lid": "3CQa",
+          "slug": "the-signalman"
+        },
+        {
+          "title": "A Ghost Story for Christmas: The Bride's Chamber",
+          "year": "2026",
+          "rating": 2.5,
+          "rewatch": false,
+          "liked": false,
+          "url": "https://letterboxd.com/darthrosenberg/film/a-ghost-story-for-christmas-the-brides-chamber/",
+          "reviewed": false,
+          "reviewUrl": null,
+          "filmUid": "film:1647588",
+          "lid": "17880",
+          "slug": "a-ghost-story-for-christmas-the-brides-chamber"
+        }
+      ],
+      "url": "https://letterboxd.com/darthrosenberg/diary/films/for/2026/12/24/"
     }
   ],
   "recent": [
+    {
+      "date": "2026-12-24",
+      "title": "Black Christmas",
+      "year": "1974",
+      "rating": 3.5,
+      "rewatch": true,
+      "liked": false,
+      "url": "https://letterboxd.com/darthrosenberg/film/black-christmas/1/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:41305",
+      "lid": "1Js6",
+      "slug": "black-christmas"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "The Signalman",
+      "year": "1976",
+      "rating": 4,
+      "rewatch": true,
+      "liked": false,
+      "url": "https://letterboxd.com/darthrosenberg/film/the-signalman/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:86429",
+      "lid": "3CQa",
+      "slug": "the-signalman"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "A Ghost Story for Christmas: The Bride's Chamber",
+      "year": "2026",
+      "rating": 2.5,
+      "rewatch": false,
+      "liked": false,
+      "url": "https://letterboxd.com/darthrosenberg/film/a-ghost-story-for-christmas-the-brides-chamber/",
+      "reviewed": false,
+      "reviewUrl": null,
+      "filmUid": "film:1647588",
+      "lid": "17880",
+      "slug": "a-ghost-story-for-christmas-the-brides-chamber"
+    },
     {
       "date": "2026-12-22",
       "title": "Emilie Muller",
@@ -31210,48 +31339,6 @@
       "filmUid": "film:1281230",
       "lid": "RL40",
       "slug": "girls-like-girls"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "The End of Oak Street",
-      "year": "2026",
-      "rating": 2.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/darthrosenberg/film/the-end-of-oak-street/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:992962",
-      "lid": "FF9a",
-      "slug": "the-end-of-oak-street"
-    },
-    {
-      "date": "2026-11-07",
-      "title": "The Animal Kingdom",
-      "year": "2023",
-      "rating": 3.5,
-      "rewatch": false,
-      "liked": false,
-      "url": "https://letterboxd.com/darthrosenberg/film/the-animal-kingdom-2023/",
-      "reviewed": true,
-      "reviewUrl": "https://letterboxd.com/darthrosenberg/film/the-animal-kingdom-2023/",
-      "filmUid": "film:847883",
-      "lid": "zzJk",
-      "slug": "the-animal-kingdom-2023"
-    },
-    {
-      "date": "2026-11-06",
-      "title": "Godzilla Minus One",
-      "year": "2023",
-      "rating": 4,
-      "rewatch": true,
-      "liked": false,
-      "url": "https://letterboxd.com/darthrosenberg/film/godzilla-minus-one/1/",
-      "reviewed": false,
-      "reviewUrl": null,
-      "filmUid": "film:845706",
-      "lid": "zu4c",
-      "slug": "godzilla-minus-one"
     }
   ],
   "byYear": {
@@ -39243,33 +39330,33 @@
     "2026": {
       "scope": "year",
       "films": null,
-      "entries": 273,
-      "distinctFilms": 271,
+      "entries": 276,
+      "distinctFilms": 274,
       "firstEntry": "2026-01-01",
-      "lastEntry": "2026-12-22",
-      "spanDays": 356,
-      "daysActive": 213,
-      "multiFilmDays": 42,
-      "rewatches": 22,
+      "lastEntry": "2026-12-24",
+      "spanDays": 358,
+      "daysActive": 214,
+      "multiFilmDays": 43,
+      "rewatches": 24,
       "liked": 10,
-      "rated": 268,
+      "rated": 271,
       "releaseBreakdown": {
-        "sameYear": 37,
-        "older": 236,
+        "sameYear": 38,
+        "older": 238,
         "other": 0
       },
       "watchBreakdown": {
-        "firstWatches": 251,
-        "rewatches": 22
+        "firstWatches": 252,
+        "rewatches": 24
       },
       "reviewBreakdown": {
         "reviewed": 30,
-        "notReviewed": 243
+        "notReviewed": 246
       },
       "averageRating": 3.4,
       "perDay": 0.77,
       "perWeek": 5.4,
-      "perMonth": 23.3,
+      "perMonth": 23.5,
       "streak": {
         "length": 11,
         "startDate": "2026-10-16",
@@ -39288,8 +39375,8 @@
       "perYear": [
         {
           "year": 2026,
-          "films": 273,
-          "days": 213
+          "films": 276,
+          "days": 214
         }
       ],
       "perWeekday": [
@@ -39297,7 +39384,7 @@
         31,
         32,
         38,
-        38,
+        41,
         43,
         54
       ],
@@ -39313,7 +39400,7 @@
         20,
         40,
         12,
-        7
+        10
       ],
       "monthSeries": [
         {
@@ -39362,7 +39449,7 @@
         },
         {
           "month": "2026-12",
-          "count": 7
+          "count": 10
         }
       ],
       "weekSeries": [
@@ -39676,7 +39763,7 @@
           "week": 52,
           "start": "2026-12-21",
           "end": "2026-12-27",
-          "count": 1
+          "count": 4
         },
         {
           "week": 53,
@@ -39700,7 +39787,7 @@
         },
         {
           "rating": 2.5,
-          "count": 27
+          "count": 28
         },
         {
           "rating": 3,
@@ -39712,7 +39799,7 @@
         },
         {
           "rating": 4,
-          "count": 64
+          "count": 66
         },
         {
           "rating": 4.5,
@@ -39769,7 +39856,7 @@
         {
           "decade": 1970,
           "label": "1970s",
-          "count": 15,
+          "count": 17,
           "averageRating": 3.5
         },
         {
@@ -39799,7 +39886,7 @@
         {
           "decade": 2020,
           "label": "2020s",
-          "count": 132,
+          "count": 133,
           "averageRating": 3.5
         }
       ],
@@ -39912,47 +39999,47 @@
           "slug": "inside-no-9-dead-line"
         },
         {
-          "n": 273,
+          "n": 276,
           "kind": "latest",
-          "date": "2026-12-22",
-          "title": "Emilie Muller",
-          "year": "1993",
-          "rating": 4.5,
-          "url": "https://letterboxd.com/darthrosenberg/film/emilie-muller/1/",
+          "date": "2026-12-24",
+          "title": "A Ghost Story for Christmas: The Bride's Chamber",
+          "year": "2026",
+          "rating": 2.5,
+          "url": "https://letterboxd.com/darthrosenberg/film/a-ghost-story-for-christmas-the-brides-chamber/",
           "reviewed": false,
           "reviewUrl": null,
-          "filmUid": "film:346213",
-          "lid": "ewEO",
-          "slug": "emilie-muller"
+          "filmUid": "film:1647588",
+          "lid": "17880",
+          "slug": "a-ghost-story-for-christmas-the-brides-chamber"
         }
       ]
     }
   },
   "allTime": {
     "scope": "all",
-    "films": 3441,
-    "entries": 3020,
-    "distinctFilms": 2920,
+    "films": 3442,
+    "entries": 3023,
+    "distinctFilms": 2922,
     "firstEntry": "2011-06-07",
-    "lastEntry": "2026-12-22",
-    "spanDays": 5678,
-    "daysActive": 1684,
-    "multiFilmDays": 725,
-    "rewatches": 112,
+    "lastEntry": "2026-12-24",
+    "spanDays": 5680,
+    "daysActive": 1685,
+    "multiFilmDays": 726,
+    "rewatches": 114,
     "liked": 135,
-    "rated": 2839,
+    "rated": 2842,
     "releaseBreakdown": {
-      "sameYear": 301,
-      "older": 2718,
+      "sameYear": 302,
+      "older": 2720,
       "other": 1
     },
     "watchBreakdown": {
-      "firstWatches": 2908,
-      "rewatches": 112
+      "firstWatches": 2909,
+      "rewatches": 114
     },
     "reviewBreakdown": {
       "reviewed": 233,
-      "notReviewed": 2787
+      "notReviewed": 2790
     },
     "averageRating": 3.5,
     "perDay": 0.53,
@@ -40046,8 +40133,8 @@
       },
       {
         "year": 2026,
-        "films": 273,
-        "days": 213
+        "films": 276,
+        "days": 214
       }
     ],
     "perWeekday": [
@@ -40055,7 +40142,7 @@
       364,
       368,
       379,
-      348,
+      351,
       493,
       490
     ],
@@ -40071,7 +40158,7 @@
       341,
       487,
       252,
-      197
+      200
     ],
     "monthSeries": [
       {
@@ -40820,7 +40907,7 @@
       },
       {
         "month": "2026-12",
-        "count": 7
+        "count": 10
       }
     ],
     "weekSeries": [],
@@ -40843,7 +40930,7 @@
       },
       {
         "rating": 2.5,
-        "count": 282
+        "count": 283
       },
       {
         "rating": 3,
@@ -40855,7 +40942,7 @@
       },
       {
         "rating": 4,
-        "count": 685
+        "count": 687
       },
       {
         "rating": 4.5,
@@ -40918,7 +41005,7 @@
       {
         "decade": 1970,
         "label": "1970s",
-        "count": 169,
+        "count": 171,
         "averageRating": 3.5
       },
       {
@@ -40948,7 +41035,7 @@
       {
         "decade": 2020,
         "label": "2020s",
-        "count": 820,
+        "count": 821,
         "averageRating": 3.5
       }
     ],
@@ -41082,6 +41169,16 @@
         "slug": "apollo-13",
         "views": 2,
         "averageRating": 3
+      },
+      {
+        "title": "Black Christmas",
+        "year": "1974",
+        "url": "https://letterboxd.com/darthrosenberg/film/black-christmas/",
+        "filmUid": "film:41305",
+        "lid": "1Js6",
+        "slug": "black-christmas",
+        "views": 2,
+        "averageRating": 4
       },
       {
         "title": "Black Mirror: San Junipero",
@@ -41943,18 +42040,18 @@
         "slug": "five-star-2025"
       },
       {
-        "n": 3020,
+        "n": 3023,
         "kind": "latest",
-        "date": "2026-12-22",
-        "title": "Emilie Muller",
-        "year": "1993",
-        "rating": 4.5,
-        "url": "https://letterboxd.com/darthrosenberg/film/emilie-muller/1/",
+        "date": "2026-12-24",
+        "title": "A Ghost Story for Christmas: The Bride's Chamber",
+        "year": "2026",
+        "rating": 2.5,
+        "url": "https://letterboxd.com/darthrosenberg/film/a-ghost-story-for-christmas-the-brides-chamber/",
         "reviewed": false,
         "reviewUrl": null,
-        "filmUid": "film:346213",
-        "lid": "ewEO",
-        "slug": "emilie-muller"
+        "filmUid": "film:1647588",
+        "lid": "17880",
+        "slug": "a-ghost-story-for-christmas-the-brides-chamber"
       }
     ]
   }
