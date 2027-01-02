@@ -94,8 +94,8 @@
     "https://letterboxd.com/film/obsession-2025/": {
       "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/3/4/4/7/2/1234472-obsession-2025-2-0-600-0-900-crop.jpg?v=cff6fc00b6",
       "runtime": 109,
-      "averageRating": 4.08,
-      "fetchedAt": "2026-08-31T14:31:52.889Z"
+      "averageRating": 4.04,
+      "fetchedAt": "2027-01-02T15:31:57.424Z"
     },
     "https://letterboxd.com/film/dude-wheres-my-car/": {
       "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/5/6/2/47562-dude-where-s-my-car--0-600-0-900-crop.jpg?v=8182d1eea5",
@@ -354,6 +354,288 @@
       "runtime": 151,
       "averageRating": 4.09,
       "fetchedAt": "2026-12-30T05:33:52.716Z"
+    },
+    "https://letterboxd.com/film/rose-2026/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/0/6/3/5/0/7/1063507-rose-2026-0-600-0-900-crop.jpg?v=b2291a7e52",
+      "runtime": 94,
+      "averageRating": 3.86,
+      "fetchedAt": "2027-01-02T15:31:50.188Z"
+    },
+    "https://letterboxd.com/film/wild-horse-nine/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/0/2/6/3/2/802632-wild-horse-nine-0-600-0-900-crop.jpg?v=eade7a541c",
+      "runtime": 117,
+      "averageRating": 4.13,
+      "fetchedAt": "2027-01-02T15:31:50.306Z"
+    },
+    "https://letterboxd.com/film/ghost-in-the-cell/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/2/7/7/6/6/3/1277663-ghost-in-the-cell-0-600-0-900-crop.jpg?v=de85a4a3ba",
+      "runtime": 106,
+      "averageRating": 3.46,
+      "fetchedAt": "2027-01-02T15:31:50.526Z"
+    },
+    "https://letterboxd.com/film/it-was-just-an-accident/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/3/3/4/9/8/1333498-it-was-just-an-accident-0-600-0-900-crop.jpg?v=d1e92cf746",
+      "runtime": 103,
+      "averageRating": 4,
+      "fetchedAt": "2027-01-02T15:31:50.643Z"
+    },
+    "https://letterboxd.com/film/frankenstein-2025/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/8/1/0/0/958100-frankenstein-2025-0-600-0-900-crop.jpg?v=49a1ca2305",
+      "runtime": 150,
+      "averageRating": 3.83,
+      "fetchedAt": "2027-01-02T15:31:50.750Z"
+    },
+    "https://letterboxd.com/film/adolescence-2025/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/3/2/6/8/2/8/1326828-adolescence-2025-0-600-0-900-crop.jpg?v=dde7c2d9f0",
+      "runtime": 228,
+      "averageRating": 4.08,
+      "fetchedAt": "2027-01-02T15:31:50.858Z"
+    },
+    "https://letterboxd.com/film/left-handed-girl/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/0/0/1/2/8/900128-left-handed-girl-0-600-0-900-crop.jpg?v=b8832bf1ce",
+      "runtime": 109,
+      "averageRating": 3.9,
+      "fetchedAt": "2027-01-02T15:31:50.986Z"
+    },
+    "https://letterboxd.com/film/the-count-of-monte-cristo-2024/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/7/7/8/3/5/977835-the-count-of-monte-cristo-2024-0-600-0-900-crop.jpg?v=f72dd77674",
+      "runtime": 178,
+      "averageRating": 4.09,
+      "fetchedAt": "2027-01-02T15:31:51.084Z"
+    },
+    "https://letterboxd.com/film/the-substance/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/3/8/1/4/0/838140-the-substance-0-600-0-900-crop.jpg?v=ab9e1072f8",
+      "runtime": 142,
+      "averageRating": 3.72,
+      "fetchedAt": "2027-01-02T15:31:51.201Z"
+    },
+    "https://letterboxd.com/film/an-urban-allegory/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/1/1/1/4/5/9/8/1114598-an-urban-allegory-0-600-0-900-crop.jpg?v=5ed5d68ef1",
+      "runtime": 21,
+      "averageRating": 3.66,
+      "fetchedAt": "2027-01-02T15:31:51.354Z"
+    },
+    "https://letterboxd.com/film/anora/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/5/9/5/4/0/959540-anora-0-600-0-900-crop.jpg?v=6f92877033",
+      "runtime": 139,
+      "averageRating": 3.76,
+      "fetchedAt": "2027-01-02T15:31:51.636Z"
+    },
+    "https://letterboxd.com/film/anatomy-of-a-fall/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/2/2/0/9/3/822093-anatomy-of-a-fall-0-600-0-900-crop.jpg?v=4efab8aedc",
+      "runtime": 151,
+      "averageRating": 4.12,
+      "fetchedAt": "2027-01-02T15:31:51.732Z"
+    },
+    "https://letterboxd.com/film/oppenheimer-2023/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/8/4/3/2/8/784328-oppenheimer-0-600-0-900-crop.jpg?v=e3c6e7a32c",
+      "runtime": 181,
+      "averageRating": 4.15,
+      "fetchedAt": "2027-01-02T15:31:51.833Z"
+    },
+    "https://letterboxd.com/film/the-killer-2023/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/1/7/6/5/4/717654-the-killer-0-600-0-900-crop.jpg?v=39fba8ec40",
+      "runtime": 118,
+      "averageRating": 3.36,
+      "fetchedAt": "2027-01-02T15:31:51.929Z"
+    },
+    "https://letterboxd.com/film/how-to-have-sex/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/9/6/9/3/5/0/969350-how-to-have-sex-0-600-0-900-crop.jpg?v=bcce0cabfa",
+      "runtime": 91,
+      "averageRating": 3.58,
+      "fetchedAt": "2027-01-02T15:31:52.157Z"
+    },
+    "https://letterboxd.com/film/godzilla-minus-one/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/4/5/7/0/6/845706-godzilla-minus-one-0-600-0-900-crop.jpg?v=77a601d6de",
+      "runtime": 125,
+      "averageRating": 4.08,
+      "fetchedAt": "2027-01-02T15:31:52.347Z"
+    },
+    "https://letterboxd.com/film/the-quiet-girl/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/8/2/2/3/3/3/822333-the-quiet-girl-0-600-0-900-crop.jpg?v=470fa951b6",
+      "runtime": 95,
+      "averageRating": 4.1,
+      "fetchedAt": "2027-01-02T15:31:52.471Z"
+    },
+    "https://letterboxd.com/film/the-banshees-of-inisherin/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/9/8/8/8/2/598882-the-banshees-of-inisherin-0-600-0-900-crop.jpg?v=933f9af6e7",
+      "runtime": 114,
+      "averageRating": 4.12,
+      "fetchedAt": "2027-01-02T15:31:52.566Z"
+    },
+    "https://letterboxd.com/film/tar-2022/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/3/4/0/9/6/734096-tar-0-600-0-900-crop.jpg?v=e6d8348cff",
+      "runtime": 158,
+      "averageRating": 3.92,
+      "fetchedAt": "2027-01-02T15:31:52.840Z"
+    },
+    "https://letterboxd.com/film/decision-to-leave/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/2/9/3/2/0/629320-decision-to-leave-0-600-0-900-crop.jpg?v=30eaeaf481",
+      "runtime": 139,
+      "averageRating": 4,
+      "fetchedAt": "2027-01-02T15:31:52.937Z"
+    },
+    "https://letterboxd.com/film/everything-everywhere-all-at-once/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/4/4/7/4/474474-everything-everywhere-all-at-once-0-600-0-900-crop.jpg?v=281f1a041e",
+      "runtime": 140,
+      "averageRating": 4.23,
+      "fetchedAt": "2027-01-02T15:31:53.032Z"
+    },
+    "https://letterboxd.com/film/the-green-knight/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/8/8/3/9/9/488399-the-green-knight-0-600-0-900-crop.jpg?v=874a267b92",
+      "runtime": 130,
+      "averageRating": 3.68,
+      "fetchedAt": "2027-01-02T15:31:53.129Z"
+    },
+    "https://letterboxd.com/film/the-french-dispatch-of-the-liberty-kansas/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/7/1/2/0/7/471207-the-french-dispatch-of-the-liberty-kansas-0-600-0-900-crop.jpg?v=e344a82574",
+      "runtime": 108,
+      "averageRating": 3.66,
+      "fetchedAt": "2027-01-02T15:31:53.418Z"
+    },
+    "https://letterboxd.com/film/censor-2021/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/8/8/7/7/6/588776-censor-0-600-0-900-crop.jpg?v=4ea7374d32",
+      "runtime": 84,
+      "averageRating": 3.14,
+      "fetchedAt": "2027-01-02T15:31:53.667Z"
+    },
+    "https://letterboxd.com/film/help-2021/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/4/2/7/7/8/742778-help-0-600-0-900-crop.jpg?v=e15fa2a2a7",
+      "runtime": 98,
+      "averageRating": 3.94,
+      "fetchedAt": "2027-01-02T15:31:53.762Z"
+    },
+    "https://letterboxd.com/film/calls-2021-1/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/7/4/4/2/1/1/744211-calls-0-600-0-900-crop.jpg?v=8c51d4d5d9",
+      "runtime": 155,
+      "averageRating": 4.02,
+      "fetchedAt": "2027-01-02T15:31:53.939Z"
+    },
+    "https://letterboxd.com/film/the-haunting-of-bly-manor/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/6/5/0/9/8/665098-the-haunting-of-bly-manor-0-600-0-900-crop.jpg?v=7f9ca10d2c",
+      "runtime": 494,
+      "averageRating": 3.95,
+      "fetchedAt": "2027-01-02T15:31:54.117Z"
+    },
+    "https://letterboxd.com/film/if-anything-happens-i-love-you/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/3/6/7/5/9/636759-if-anything-happens-i-love-you-0-600-0-900-crop.jpg?v=c4ba31d5be",
+      "runtime": 12,
+      "averageRating": 3.83,
+      "fetchedAt": "2027-01-02T15:31:54.299Z"
+    },
+    "https://letterboxd.com/film/the-queens-gambit/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/6/6/8/0/7/7/668077-the-queen-s-gambit-0-600-0-900-crop.jpg?v=13d0025c03",
+      "runtime": 393,
+      "averageRating": 4.25,
+      "fetchedAt": "2027-01-02T15:31:54.456Z"
+    },
+    "https://letterboxd.com/film/david-attenborough-a-life-on-our-planet/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/8/9/0/9/6/589096-david-attenborough-a-life-on-our-planet-0-600-0-900-crop.jpg?v=4e8f4b9cde",
+      "runtime": 83,
+      "averageRating": 4.21,
+      "fetchedAt": "2027-01-02T15:31:54.647Z"
+    },
+    "https://letterboxd.com/film/happiest-season/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/4/9/7/7/1/449771-happiest-season-0-600-0-900-crop.jpg?v=0d726c3471",
+      "runtime": 102,
+      "averageRating": 3.13,
+      "fetchedAt": "2027-01-02T15:31:54.929Z"
+    },
+    "https://letterboxd.com/film/booksmart/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/3/5/4/5/0/435450-booksmart-0-600-0-900-crop.jpg?v=5930d440be",
+      "runtime": 102,
+      "averageRating": 3.69,
+      "fetchedAt": "2027-01-02T15:31:55.186Z"
+    },
+    "https://letterboxd.com/film/season-of-love/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/3/3/3/8/1/533381-season-of-love-0-600-0-900-crop.jpg?v=6052592003",
+      "runtime": 105,
+      "averageRating": 3.01,
+      "fetchedAt": "2027-01-02T15:31:55.458Z"
+    },
+    "https://letterboxd.com/film/trapped-the-alex-cooper-story/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/5/1/3/5/8/551358-trapped-the-alex-cooper-story-0-600-0-900-crop.jpg?v=af57e9a918",
+      "runtime": 88,
+      "averageRating": 3.11,
+      "fetchedAt": "2027-01-02T15:31:55.726Z"
+    },
+    "https://letterboxd.com/film/bombshell-2019/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/5/5/1/2/1/455121-bombshell-0-600-0-900-crop.jpg?v=bc93f2df01",
+      "runtime": 109,
+      "averageRating": 3.15,
+      "fetchedAt": "2027-01-02T15:31:56.316Z"
+    },
+    "https://letterboxd.com/film/paradise-hills/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/1/7/7/6/1/417761-paradise-hills-0-600-0-900-crop.jpg?v=cdc171348f",
+      "runtime": 95,
+      "averageRating": 2.58,
+      "fetchedAt": "2027-01-02T15:31:56.533Z"
+    },
+    "https://letterboxd.com/film/hereditary/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/2/4/3/4/8/424348-hereditary-0-600-0-900-crop.jpg?v=470e48b681",
+      "runtime": 128,
+      "averageRating": 3.91,
+      "fetchedAt": "2027-01-02T15:31:56.689Z"
+    },
+    "https://letterboxd.com/film/black-mirror-bandersnatch/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/9/8/0/4/4/498044-black-mirror-bandersnatch-0-600-0-900-crop.jpg?v=ba9c453bc6",
+      "runtime": 90,
+      "averageRating": 3.3,
+      "fetchedAt": "2027-01-02T15:31:56.894Z"
+    },
+    "https://letterboxd.com/film/tomb-raider/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/6/8/3/8/3/268383-tomb-raider-0-600-0-900-crop.jpg?v=5ae4c1974d",
+      "runtime": 118,
+      "averageRating": 2.79,
+      "fetchedAt": "2027-01-02T15:31:57.146Z"
+    },
+    "https://letterboxd.com/film/the-gunfighter-2014/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/2/0/3/0/3/0/203030-the-gunfighter-0-600-0-900-crop.jpg?v=ff2da311c9",
+      "runtime": 9,
+      "averageRating": 3.7,
+      "fetchedAt": "2027-01-02T15:31:57.239Z"
+    },
+    "https://letterboxd.com/film/dr-strangelove-or-how-i-learned-to-stop-worrying-and-love-the-bomb/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/2/1/8/51218-dr-strangelove-or-how-i-learned-to-stop-worrying-and-love--0-600-0-900-crop.jpg?v=c814dfbae0",
+      "runtime": 95,
+      "averageRating": 4.3,
+      "fetchedAt": "2027-01-02T15:31:57.523Z"
+    },
+    "https://letterboxd.com/film/emilie-muller/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/3/4/6/2/1/3/346213-emilie-muller-0-600-0-900-crop.jpg?v=fe54282542",
+      "runtime": 20,
+      "averageRating": 4.35,
+      "fetchedAt": "2027-01-02T15:31:57.729Z"
+    },
+    "https://letterboxd.com/film/rashomon/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/5/7/0/51570-rashomon-0-600-0-900-crop.jpg?v=f8eb7c45da",
+      "runtime": 88,
+      "averageRating": 4.19,
+      "fetchedAt": "2027-01-02T15:31:57.856Z"
+    },
+    "https://letterboxd.com/film/harakiri/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/4/3/0/1/5/43015-harakiri-0-600-0-900-crop.jpg?v=007080a0fb",
+      "runtime": 135,
+      "averageRating": 4.68,
+      "fetchedAt": "2027-01-02T15:31:57.946Z"
+    },
+    "https://letterboxd.com/film/the-cook-the-thief-his-wife-her-lover/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/cy/cy/d9/jb/the-cook-the-thief-0-600-0-900-crop.jpg?v=7ca169fca2",
+      "runtime": 124,
+      "averageRating": 4.18,
+      "fetchedAt": "2027-01-02T15:31:58.125Z"
+    },
+    "https://letterboxd.com/film/three-colours-red/": {
+      "poster": "https://a.ltrbxd.com/resized/film-poster/5/1/9/4/0/51940-three-colors-red-0-600-0-900-crop.jpg?v=6347a21b2c",
+      "runtime": 100,
+      "averageRating": 4.33,
+      "fetchedAt": "2027-01-02T15:31:58.227Z"
+    },
+    "https://letterboxd.com/film/mustang-2015/": {
+      "poster": "https://a.ltrbxd.com/resized/sm/upload/00/8p/hs/qg/4TXzIp16Ofdw2bNFnLbfVI9QDhr-0-600-0-900-crop.jpg?v=6f7826aa6e",
+      "runtime": 97,
+      "averageRating": 4.16,
+      "fetchedAt": "2027-01-02T15:31:58.328Z"
     }
   }
 }
