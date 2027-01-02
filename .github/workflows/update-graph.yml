@@ -14,14 +14,14 @@ name: Update Letterboxd Graph + JSON Export
 #   letterboxd-data.json                        the figures, including all-time
 #
 env:
-  LETTERBOXD_USERNAME: "nichtlegacy"  # Your Letterboxd username
+  LETTERBOXD_USERNAME: "darthrosenberg"  # Your Letterboxd username
   YEARS: "last 2"                      # "last 2" = this year and last, or a list like "2026,2025"
   REVIEW_YEARS: "all"                  # "all" = every year present in the fetched diary
   SCOPE: "all"                         # "all" reads the whole diary — needed for all-time figures
   MONTH_CARDS: "2"                     # this month and last month, 0 to skip
   TOP_FILMS: "released"                # year cards rank "released" that year or everything "watched"
   MODE: "count"                        # cell colour: "count" of films or average "rating"
-  WEEK_START: "sunday"                 # "sunday" or "monday"
+  WEEK_START: "monday"                 # "sunday" or "monday"
   GRADIENT: "true"                     # "true" for colored name, "false" for white
   ANIMATE: "true"                      # "false" to disable the cell reveal animation
   EXPORT_PNG: "false"                  # Set to "true" to also generate PNG files
